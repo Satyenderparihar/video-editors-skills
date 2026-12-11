@@ -1,5 +1,5 @@
 ---
-name: video-editor-with-genius-wallah
+name: auto-video-editor
 description: End-to-end automated video editor for raw footage with adaptive presets for YouTube tutorials (16:9), historical documentaries (16:9), and YouTube Shorts / Instagram Reels (9:16).
 ---
 
